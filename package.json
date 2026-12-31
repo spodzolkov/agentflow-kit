@@ -1,0 +1,29 @@
+{
+  "name": "agentflow-kit",
+  "version": "1.0.0",
+  "description": "Deterministic multi-agent governance installer for Antigravity, Agy, VS Code, Codex, Codex CLI, Claude Code, Claude CLI, Kiro, and Kiro CLI.",
+  "type": "module",
+  "bin": {
+    "agentflow-kit": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "orch": "node .agentflow/orchestrator.mjs",
+    "security:scan": "node .agentflow/orchestrator.mjs security:scan",
+    "dashboard": "node .agentflow/orchestrator.mjs dashboard"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

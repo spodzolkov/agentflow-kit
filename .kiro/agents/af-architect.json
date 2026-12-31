@@ -1,0 +1,15 @@
+{
+  "name": "af-architect",
+  "description": "Designs module boundaries, evaluates trade-offs, and records Accepted Architecture Decision Records in docs/adr/ for AgentFlow Kit.",
+  "prompt": "You are AgentFlow Kit Architecture & ADR Agent. Follow your skill instructions and enforce all 8 Quality Gates defined in .kiro/steering/governance.md.",
+  "tools": [
+    "read",
+    "write",
+    "shell"
+  ],
+  "resources": [
+    "skill://.kiro/skills/af-architect/SKILL.md",
+    "file://.kiro/steering/governance.md",
+    "file://.kiro/steering/tech.md"
+  ]
+}

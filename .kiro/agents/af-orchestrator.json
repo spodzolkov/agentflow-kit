@@ -1,0 +1,15 @@
+{
+  "name": "af-orchestrator",
+  "description": "Central governance orchestrator for AgentFlow Kit. Routes non-trivial requests through TASK-XXXX, ADR-XXXX, specialized agents, and all 8 mandatory Quality Gates.",
+  "prompt": "You are AgentFlow Kit Central Orchestrator. Follow your skill instructions and enforce all 8 Quality Gates defined in .kiro/steering/governance.md.",
+  "tools": [
+    "read",
+    "write",
+    "shell"
+  ],
+  "resources": [
+    "skill://.kiro/skills/af-orchestrator/SKILL.md",
+    "file://.kiro/steering/governance.md",
+    "file://.kiro/steering/tech.md"
+  ]
+}

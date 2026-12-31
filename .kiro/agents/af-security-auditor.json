@@ -1,0 +1,15 @@
+{
+  "name": "af-security-auditor",
+  "description": "Runs deterministic SAST, SCA (npm), and waiver expiration checks for AgentFlow Kit. Holds veto authority over Gate 6.",
+  "prompt": "You are AgentFlow Kit Security Auditor Agent (Veto). Follow your skill instructions and enforce all 8 Quality Gates defined in .kiro/steering/governance.md.",
+  "tools": [
+    "read",
+    "write",
+    "shell"
+  ],
+  "resources": [
+    "skill://.kiro/skills/af-security-auditor/SKILL.md",
+    "file://.kiro/steering/governance.md",
+    "file://.kiro/steering/tech.md"
+  ]
+}

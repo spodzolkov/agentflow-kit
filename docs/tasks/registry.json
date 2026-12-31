@@ -1,0 +1,20 @@
+{
+  "lastNumber": 1,
+  "tasks": [
+    {
+      "id": "TASK-0001",
+      "title": "Bootstrap multi-agent governance (AgentFlow Kit)",
+      "type": "arch",
+      "status": "done",
+      "createdAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "adrs": [
+        "ADR-0001"
+      ],
+      "docVersion": "1.0.0",
+      "testStatus": "passed",
+      "securityStatus": "passed",
+      "summary": "Installed 7 agents, 8 Quality Gates, and .agentflow runtime for: antigravity, agy, vscode, codex, codex-cli, claude-code, claude-cli, kiro, kiro-cli"
+    }
+  ]
+}

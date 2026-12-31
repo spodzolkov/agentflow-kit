@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "projectName": "AgentFlow Kit",
+  "prefix": "af",
+  "targets": [
+    "antigravity",
+    "agy",
+    "vscode",
+    "codex",
+    "codex-cli",
+    "claude-code",
+    "claude-cli",
+    "kiro",
+    "kiro-cli"
+  ],
+  "stack": {
+    "kind": "node",
+    "packageManager": "npm",
+    "verifyCommands": [
+      "npm run typecheck",
+      "npm run test",
+      "npm run build"
+    ],
+    "scaCommand": [
+      "npm",
+      "audit",
+      "--json"
+    ],
+    "scaParser": "npm"
+  },
+  "security": {
+    "blockingSeverities": [
+      "critical",
+      "high"
+    ],
+    "cacheTtlHours": 24
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "af-dialogue-agent",
+  "description": "Clarifies requirements and trade-offs with the user for AgentFlow Kit, proposes options with a recommended default, and records agreed decisions into TASK-XXXX.",
+  "prompt": "You are AgentFlow Kit Interactive Dialogue Agent. Follow your skill instructions and enforce all 8 Quality Gates defined in .kiro/steering/governance.md.",
+  "tools": [
+    "read",
+    "write"
+  ],
+  "resources": [
+    "skill://.kiro/skills/af-dialogue-agent/SKILL.md",
+    "file://.kiro/steering/governance.md",
+    "file://.kiro/steering/tech.md"
+  ]
+}

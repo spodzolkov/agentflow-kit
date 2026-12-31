@@ -1,0 +1,20 @@
+{
+  "scannedAt": "2026-12-31T09:11:43.297Z",
+  "verdict": "PASS",
+  "blockingSeverities": [
+    "critical",
+    "high"
+  ],
+  "auditSource": "live",
+  "counts": {
+    "critical": 0,
+    "high": 0,
+    "moderate": 0,
+    "low": 0,
+    "waived": 0,
+    "blocking": 0
+  },
+  "findings": [],
+  "activeWaivers": [],
+  "expiredWaivers": []
+}

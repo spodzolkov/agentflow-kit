@@ -1,0 +1,19 @@
+{
+  "docVersion": "1.0.0",
+  "appVersion": "1.0.0",
+  "updatedAt": "2026-12-31",
+  "history": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "level": "initial",
+      "summary": "Initial multi-agent governance bootstrap by agentflow-kit (targets: antigravity, agy, vscode, codex, codex-cli, claude-code, claude-cli, kiro, kiro-cli)",
+      "tasks": [
+        "TASK-0001"
+      ],
+      "adrs": [
+        "ADR-0001"
+      ]
+    }
+  ]
+}
